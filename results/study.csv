@@ -1,0 +1,5 @@
+ecosystem,root_min,low_below,depth,roots,root_unknown,eligible,has_dependencies,with_low,with_osv,with_both,with_either,transitive_only,unresolved_only,observed_pct,possible_pct,flagged_versions,shared_versions,max_roots_one_version
+npm,7,5,all,50,10,9,6,5,0,0,5,2,0,55.56,55.56,63,8,2
+pypi,7,5,all,48,3,18,13,8,0,0,8,2,2,44.44,55.56,15,1,4
+go,7,5,all,49,13,10,5,2,3,2,3,0,1,30.0,40.0,9,0,1
+all,7,5,all,147,26,37,24,15,3,2,16,4,3,43.24,51.35,87,9,4

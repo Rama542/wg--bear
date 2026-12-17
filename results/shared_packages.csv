@@ -1,0 +1,97 @@
+scope,name,market_versions,bike_versions,same_version,repository,score,score_date
+All lockfile entries,@next/env,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-darwin-arm64,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-darwin-x64,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-linux-arm64-gnu,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-linux-arm64-musl,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-linux-x64-gnu,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-linux-x64-musl,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-win32-arm64-msvc,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@next/swc-win32-x64-msvc,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,@swc/helpers,0.5.5,0.5.15,False,swc-project/swc,6.9,2026-11-16
+All lockfile entries,@types/node,22.7.4,20.19.39,False,DefinitelyTyped/DefinitelyTyped,6.6,2026-12-14
+All lockfile entries,@types/prop-types,15.7.15,15.7.15,True,DefinitelyTyped/DefinitelyTyped,6.6,2026-12-14
+All lockfile entries,@types/react,18.3.3,18.3.28,False,DefinitelyTyped/DefinitelyTyped,6.6,2026-12-14
+All lockfile entries,@types/react-dom,18.3.0,18.3.7,False,DefinitelyTyped/DefinitelyTyped,6.6,2026-12-14
+All lockfile entries,ansi-regex,5.0.1,5.0.1,True,chalk/ansi-regex,4.3,2026-12-07
+All lockfile entries,ansi-styles,4.3.0,4.3.0,True,chalk/ansi-styles,3.7,2026-12-14
+All lockfile entries,caniuse-lite,1.0.30001810,1.0.30001791,False,browserslist/caniuse-lite,4.5,2026-11-30
+All lockfile entries,client-only,0.0.1,0.0.1,True,,,
+All lockfile entries,color-convert,2.0.1,2.0.1,True,Qix-/color-convert,3.3,2026-11-30
+All lockfile entries,color-name,1.1.4,1.1.4,True,colorjs/color-name,2.1,2026-12-14
+All lockfile entries,csstype,3.2.3,3.1.1 3.2.3,True,frenic/csstype,3.9,2026-11-30
+All lockfile entries,emoji-regex,8.0.0,9.2.2,False,mathiasbynens/emoji-regex,3.7,2026-11-30
+All lockfile entries,escalade,3.2.0,3.2.0,True,lukeed/escalade,2.9,2026-11-30
+All lockfile entries,fsevents,2.3.3,2.3.3,True,fsevents/fsevents,3.1,2026-11-30
+All lockfile entries,js-tokens,4.0.0,4.0.0,True,lydell/js-tokens,3.2,2026-11-23
+All lockfile entries,loose-envify,1.4.0,1.4.0,True,zertosh/loose-envify,2.1,2026-12-07
+All lockfile entries,nanoid,3.3.18,3.3.11,False,ai/nanoid,6.4,2026-11-30
+All lockfile entries,next,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+All lockfile entries,picocolors,1.1.1,1.1.1,True,alexeyraspopov/picocolors,3.2,2026-11-30
+All lockfile entries,postcss,8.4.31,8.4.31 8.5.12,True,postcss/postcss,7.6,2026-11-30
+All lockfile entries,react,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+All lockfile entries,react-dom,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+All lockfile entries,scheduler,0.23.2,0.23.2,True,facebook/react,7.3,2026-12-14
+All lockfile entries,source-map-js,1.2.1,1.2.1,True,7rulnik/source-map-js,4.8,2026-11-30
+All lockfile entries,strip-ansi,6.0.1,6.0.1,True,chalk/strip-ansi,3.6,2026-12-14
+All lockfile entries,styled-jsx,5.1.1,5.1.6,False,vercel/styled-jsx,5.9,2026-11-16
+All lockfile entries,tslib,2.8.1,2.4.1 2.8.1,True,Microsoft/tslib,8.1,2026-11-30
+All lockfile entries,typescript,5.6.3,5.9.3,False,microsoft/TypeScript,7.1,2026-12-16T05:40:15Z
+All lockfile entries,undici-types,6.19.8,6.21.0,False,nodejs/undici,7.5,2026-12-16T13:46:53Z
+Exclude dev,@next/env,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-darwin-arm64,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-darwin-x64,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-linux-arm64-gnu,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-linux-arm64-musl,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-linux-x64-gnu,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-linux-x64-musl,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-win32-arm64-msvc,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@next/swc-win32-x64-msvc,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,@swc/helpers,0.5.5,0.5.15,False,swc-project/swc,6.9,2026-11-16
+Exclude dev,caniuse-lite,1.0.30001810,1.0.30001791,False,browserslist/caniuse-lite,4.5,2026-11-30
+Exclude dev,client-only,0.0.1,0.0.1,True,,,
+Exclude dev,js-tokens,4.0.0,4.0.0,True,lydell/js-tokens,3.2,2026-11-23
+Exclude dev,loose-envify,1.4.0,1.4.0,True,zertosh/loose-envify,2.1,2026-12-07
+Exclude dev,nanoid,3.3.18,3.3.11,False,ai/nanoid,6.4,2026-11-30
+Exclude dev,next,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev,picocolors,1.1.1,1.1.1,True,alexeyraspopov/picocolors,3.2,2026-11-30
+Exclude dev,postcss,8.4.31,8.4.31,True,postcss/postcss,7.6,2026-11-30
+Exclude dev,react,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+Exclude dev,react-dom,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+Exclude dev,scheduler,0.23.2,0.23.2,True,facebook/react,7.3,2026-12-14
+Exclude dev,source-map-js,1.2.1,1.2.1,True,7rulnik/source-map-js,4.8,2026-11-30
+Exclude dev,styled-jsx,5.1.1,5.1.6,False,vercel/styled-jsx,5.9,2026-11-16
+Exclude dev,tslib,2.8.1,2.4.1 2.8.1,True,Microsoft/tslib,8.1,2026-11-30
+macOS arm64,@next/env,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+macOS arm64,@next/swc-darwin-arm64,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+macOS arm64,@swc/helpers,0.5.5,0.5.15,False,swc-project/swc,6.9,2026-11-16
+macOS arm64,caniuse-lite,1.0.30001810,1.0.30001791,False,browserslist/caniuse-lite,4.5,2026-11-30
+macOS arm64,client-only,0.0.1,0.0.1,True,,,
+macOS arm64,js-tokens,4.0.0,4.0.0,True,lydell/js-tokens,3.2,2026-11-23
+macOS arm64,loose-envify,1.4.0,1.4.0,True,zertosh/loose-envify,2.1,2026-12-07
+macOS arm64,nanoid,3.3.18,3.3.11,False,ai/nanoid,6.4,2026-11-30
+macOS arm64,next,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+macOS arm64,picocolors,1.1.1,1.1.1,True,alexeyraspopov/picocolors,3.2,2026-11-30
+macOS arm64,postcss,8.4.31,8.4.31,True,postcss/postcss,7.6,2026-11-30
+macOS arm64,react,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+macOS arm64,react-dom,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+macOS arm64,scheduler,0.23.2,0.23.2,True,facebook/react,7.3,2026-12-14
+macOS arm64,source-map-js,1.2.1,1.2.1,True,7rulnik/source-map-js,4.8,2026-11-30
+macOS arm64,styled-jsx,5.1.1,5.1.6,False,vercel/styled-jsx,5.9,2026-11-16
+macOS arm64,tslib,2.8.1,2.4.1 2.8.1,True,Microsoft/tslib,8.1,2026-11-30
+Exclude dev and optional,@next/env,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev and optional,@swc/helpers,0.5.5,0.5.15,False,swc-project/swc,6.9,2026-11-16
+Exclude dev and optional,caniuse-lite,1.0.30001810,1.0.30001791,False,browserslist/caniuse-lite,4.5,2026-11-30
+Exclude dev and optional,client-only,0.0.1,0.0.1,True,,,
+Exclude dev and optional,js-tokens,4.0.0,4.0.0,True,lydell/js-tokens,3.2,2026-11-23
+Exclude dev and optional,loose-envify,1.4.0,1.4.0,True,zertosh/loose-envify,2.1,2026-12-07
+Exclude dev and optional,nanoid,3.3.18,3.3.11,False,ai/nanoid,6.4,2026-11-30
+Exclude dev and optional,next,14.2.15,15.5.15,False,vercel/next.js,6.1,2026-12-14
+Exclude dev and optional,picocolors,1.1.1,1.1.1,True,alexeyraspopov/picocolors,3.2,2026-11-30
+Exclude dev and optional,postcss,8.4.31,8.4.31,True,postcss/postcss,7.6,2026-11-30
+Exclude dev and optional,react,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+Exclude dev and optional,react-dom,18.3.1,18.3.1,True,facebook/react,7.3,2026-12-14
+Exclude dev and optional,scheduler,0.23.2,0.23.2,True,facebook/react,7.3,2026-12-14
+Exclude dev and optional,source-map-js,1.2.1,1.2.1,True,7rulnik/source-map-js,4.8,2026-11-30
+Exclude dev and optional,styled-jsx,5.1.1,5.1.6,False,vercel/styled-jsx,5.9,2026-11-16
+Exclude dev and optional,tslib,2.8.1,2.4.1 2.8.1,True,Microsoft/tslib,8.1,2026-11-30

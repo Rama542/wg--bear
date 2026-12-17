@@ -1,0 +1,5 @@
+scope,shared_names,shared_version,compiler_names,scored_names,mapped_repos,scored_repos,next_names,name_mean,repo_mean
+All lockfile entries,39,19,8,38,24,24,10,5.4526,4.9125
+Exclude dev,24,10,8,23,12,12,10,5.8957,5.5083
+macOS arm64,17,10,1,16,12,12,3,5.8063,5.5083
+Exclude dev and optional,16,10,0,15,12,12,2,5.7867,5.5083

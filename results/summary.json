@@ -1,0 +1,340 @@
+{
+  "personal": {
+    "projects": [
+      {
+        "project": "MarketMind AI",
+        "lockfile_entries": 149,
+        "syft_dependency_versions": 115,
+        "root_http": 404,
+        "root_score": null
+      },
+      {
+        "project": "BikeSense",
+        "lockfile_entries": 493,
+        "syft_dependency_versions": 149,
+        "root_http": 404,
+        "root_score": null
+      }
+    ],
+    "scopes": [
+      {
+        "scope": "All lockfile entries",
+        "shared_names": 39,
+        "shared_version": 19,
+        "compiler_names": 8,
+        "scored_names": 38,
+        "mapped_repos": 24,
+        "scored_repos": 24,
+        "next_names": 10,
+        "name_mean": 5.4526,
+        "repo_mean": 4.9125
+      },
+      {
+        "scope": "Exclude dev",
+        "shared_names": 24,
+        "shared_version": 10,
+        "compiler_names": 8,
+        "scored_names": 23,
+        "mapped_repos": 12,
+        "scored_repos": 12,
+        "next_names": 10,
+        "name_mean": 5.8957,
+        "repo_mean": 5.5083
+      },
+      {
+        "scope": "macOS arm64",
+        "shared_names": 17,
+        "shared_version": 10,
+        "compiler_names": 1,
+        "scored_names": 16,
+        "mapped_repos": 12,
+        "scored_repos": 12,
+        "next_names": 3,
+        "name_mean": 5.8063,
+        "repo_mean": 5.5083
+      },
+      {
+        "scope": "Exclude dev and optional",
+        "shared_names": 16,
+        "shared_version": 10,
+        "compiler_names": 0,
+        "scored_names": 15,
+        "mapped_repos": 12,
+        "scored_repos": 12,
+        "next_names": 2,
+        "name_mean": 5.7867,
+        "repo_mean": 5.5083
+      }
+    ]
+  },
+  "reference": {
+    "coverage": [
+      {
+        "ecosystem": "npm",
+        "roots": 50,
+        "nonempty": 38,
+        "dependency_versions": 1173,
+        "mapped_versions": 1064,
+        "scored_versions": 846,
+        "mapped_repos": 675,
+        "scored_repos": 527
+      },
+      {
+        "ecosystem": "pypi",
+        "roots": 48,
+        "nonempty": 32,
+        "dependency_versions": 137,
+        "mapped_versions": 115,
+        "scored_versions": 98,
+        "mapped_repos": 112,
+        "scored_repos": 95
+      },
+      {
+        "ecosystem": "go",
+        "roots": 49,
+        "nonempty": 17,
+        "dependency_versions": 53,
+        "mapped_versions": 53,
+        "scored_versions": 33,
+        "mapped_repos": 37,
+        "scored_repos": 31
+      },
+      {
+        "ecosystem": "all",
+        "roots": 147,
+        "nonempty": 87,
+        "dependency_versions": 1363,
+        "mapped_versions": 1232,
+        "scored_versions": 977,
+        "mapped_repos": 824,
+        "scored_repos": 653
+      }
+    ],
+    "results": [
+      {
+        "ecosystem": "npm",
+        "root_min": 7,
+        "low_below": 5,
+        "depth": "all",
+        "roots": 50,
+        "root_unknown": 10,
+        "eligible": 9,
+        "has_dependencies": 6,
+        "with_low": 5,
+        "with_osv": 0,
+        "with_both": 0,
+        "with_either": 5,
+        "transitive_only": 2,
+        "unresolved_only": 0,
+        "observed_pct": 55.56,
+        "possible_pct": 55.56,
+        "flagged_versions": 63,
+        "shared_versions": 8,
+        "max_roots_one_version": 2
+      },
+      {
+        "ecosystem": "pypi",
+        "root_min": 7,
+        "low_below": 5,
+        "depth": "all",
+        "roots": 48,
+        "root_unknown": 3,
+        "eligible": 18,
+        "has_dependencies": 13,
+        "with_low": 8,
+        "with_osv": 0,
+        "with_both": 0,
+        "with_either": 8,
+        "transitive_only": 2,
+        "unresolved_only": 2,
+        "observed_pct": 44.44,
+        "possible_pct": 55.56,
+        "flagged_versions": 15,
+        "shared_versions": 1,
+        "max_roots_one_version": 4
+      },
+      {
+        "ecosystem": "go",
+        "root_min": 7,
+        "low_below": 5,
+        "depth": "all",
+        "roots": 49,
+        "root_unknown": 13,
+        "eligible": 10,
+        "has_dependencies": 5,
+        "with_low": 2,
+        "with_osv": 3,
+        "with_both": 2,
+        "with_either": 3,
+        "transitive_only": 0,
+        "unresolved_only": 1,
+        "observed_pct": 30.0,
+        "possible_pct": 40.0,
+        "flagged_versions": 9,
+        "shared_versions": 0,
+        "max_roots_one_version": 1
+      },
+      {
+        "ecosystem": "all",
+        "root_min": 7,
+        "low_below": 5,
+        "depth": "all",
+        "roots": 147,
+        "root_unknown": 26,
+        "eligible": 37,
+        "has_dependencies": 24,
+        "with_low": 15,
+        "with_osv": 3,
+        "with_both": 2,
+        "with_either": 16,
+        "transitive_only": 4,
+        "unresolved_only": 3,
+        "observed_pct": 43.24,
+        "possible_pct": 51.35,
+        "flagged_versions": 87,
+        "shared_versions": 9,
+        "max_roots_one_version": 4
+      }
+    ],
+    "top_checks": [
+      {
+        "ecosystem": "npm",
+        "unit": "repository",
+        "check": "CII-Best-Practices",
+        "below5": 524,
+        "measured": 527,
+        "unknown": 148,
+        "rate_pct": 99.43
+      },
+      {
+        "ecosystem": "npm",
+        "unit": "repository",
+        "check": "Fuzzing",
+        "below5": 519,
+        "measured": 526,
+        "unknown": 149,
+        "rate_pct": 98.67
+      },
+      {
+        "ecosystem": "npm",
+        "unit": "repository",
+        "check": "Branch-Protection",
+        "below5": 396,
+        "measured": 410,
+        "unknown": 265,
+        "rate_pct": 96.59
+      },
+      {
+        "ecosystem": "pypi",
+        "unit": "repository",
+        "check": "CII-Best-Practices",
+        "below5": 87,
+        "measured": 95,
+        "unknown": 17,
+        "rate_pct": 91.58
+      },
+      {
+        "ecosystem": "pypi",
+        "unit": "repository",
+        "check": "Branch-Protection",
+        "below5": 54,
+        "measured": 63,
+        "unknown": 49,
+        "rate_pct": 85.71
+      },
+      {
+        "ecosystem": "pypi",
+        "unit": "repository",
+        "check": "SAST",
+        "below5": 66,
+        "measured": 91,
+        "unknown": 21,
+        "rate_pct": 72.53
+      },
+      {
+        "ecosystem": "go",
+        "unit": "repository",
+        "check": "CII-Best-Practices",
+        "below5": 31,
+        "measured": 31,
+        "unknown": 6,
+        "rate_pct": 100.0
+      },
+      {
+        "ecosystem": "go",
+        "unit": "repository",
+        "check": "Branch-Protection",
+        "below5": 18,
+        "measured": 18,
+        "unknown": 19,
+        "rate_pct": 100.0
+      },
+      {
+        "ecosystem": "go",
+        "unit": "repository",
+        "check": "SAST",
+        "below5": 27,
+        "measured": 30,
+        "unknown": 7,
+        "rate_pct": 90.0
+      },
+      {
+        "ecosystem": "all",
+        "unit": "repository",
+        "check": "CII-Best-Practices",
+        "below5": 642,
+        "measured": 653,
+        "unknown": 171,
+        "rate_pct": 98.32
+      },
+      {
+        "ecosystem": "all",
+        "unit": "repository",
+        "check": "Branch-Protection",
+        "below5": 468,
+        "measured": 491,
+        "unknown": 333,
+        "rate_pct": 95.32
+      },
+      {
+        "ecosystem": "all",
+        "unit": "repository",
+        "check": "Fuzzing",
+        "below5": 590,
+        "measured": 652,
+        "unknown": 172,
+        "rate_pct": 90.49
+      }
+    ],
+    "sharing": [
+      {
+        "ecosystem": "npm",
+        "roots": 50,
+        "flagged_versions": 511,
+        "shared_versions": 186,
+        "max_roots_one_version": 13
+      },
+      {
+        "ecosystem": "pypi",
+        "roots": 48,
+        "flagged_versions": 31,
+        "shared_versions": 4,
+        "max_roots_one_version": 7
+      },
+      {
+        "ecosystem": "go",
+        "roots": 49,
+        "flagged_versions": 27,
+        "shared_versions": 3,
+        "max_roots_one_version": 2
+      },
+      {
+        "ecosystem": "all",
+        "roots": 147,
+        "flagged_versions": 569,
+        "shared_versions": 193,
+        "max_roots_one_version": 13
+      }
+    ]
+  }
+}

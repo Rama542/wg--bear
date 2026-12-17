@@ -1,0 +1,5 @@
+ecosystem,roots,flagged_versions,shared_versions,max_roots_one_version
+npm,50,511,186,13
+pypi,48,31,4,7
+go,49,27,3,2
+all,147,569,193,13
