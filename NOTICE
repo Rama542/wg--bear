@@ -1,0 +1,24 @@
+Rama Sasank Gudipati | Independent application project | 16 December 2026
+
+This applicant study is independent of OpenSSF and carries no endorsement.
+
+The reference data is a modified, deidentified projection of public research
+by Anuragkumar-687 in guac-inherited-risk, from the BEAR issue 94 discussion.
+Revision b55ecac21090a35d4db5ae0b63edd624b47439cc
+https://github.com/Anuragkumar-687/guac-inherited-risk/tree/b55ecac21090a35d4db5ae0b63edd624b47439cc/results-top50
+The original work is licensed under Apache License 2.0. A copy accompanies
+this repository in docs/UPSTREAM-LICENSE.txt. The original authors collected
+the GUAC graph, Syft inventories, public OSV results and Scorecard snapshots.
+This study substitutes numerical identifiers, keeps only direct edges within
+each origin, selects the direct Scorecard results and retains one public
+advisory flag per version. It calculates new counts from those records.
+
+The two separate project inventories use public npm lockfiles from
+Rama542/Ai-demand-forecasting and Ram04102007/Bike-Sense. The npm registry
+and OpenSSF Scorecard supplied the package and repository metadata.
+Their original terms and attribution apply. No upstream source code,
+access tokens or applicant contact details are needed to replay the study.
+
+The applicant used AI assistance to prepare the analysis code and written
+materials. All pull request links refer to the named contributor's public
+GitHub history. The proof of concept is separate from those contributions.
